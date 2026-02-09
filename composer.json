@@ -1,0 +1,14 @@
+{
+  "name": "tuusuario/webservice_tienda",
+  "description": "Servicio SOAP para la tarea - tienda web",
+  "type": "project",
+  "require": {
+    "php": ">=7.2",
+    "php2wsdl/php2wsdl": "^0.7"
+  },
+  "autoload": {
+    "psr-4": {
+      "TiendaWeb\\": "src/"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+# Dependencias de Composer
+/vendor/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE y editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporales
+/temp/
+/tmp/
+
+# Logs
+*.log
+
+# WSDL generado (opcional - puedes incluirlo o generarlo cada vez)
+# public/servicio.wsdl
